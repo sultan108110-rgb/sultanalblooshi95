@@ -28,6 +28,7 @@ CREATE TABLE IF NOT EXISTS tasks (
     FOREIGN KEY(employee_id) REFERENCES users(id)
 )''')
 
+# تم تصحيح الإغلاق هنا في السطر القادم ليكون بالثلاث قتبات بشكل سليم
 cursor.execute('''
 CREATE TABLE IF NOT EXISTS productivity (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -36,7 +37,7 @@ CREATE TABLE IF NOT EXISTS productivity (
     rate REAL,
     notes TEXT,
     FOREIGN KEY(employee_id) REFERENCES users(id)
-)''")
+)''')
 conn.commit()
 
 # إنشاء الحسابات الافتراضية عند التشغيل لأول مرة
